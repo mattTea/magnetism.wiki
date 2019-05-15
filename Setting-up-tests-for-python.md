@@ -12,15 +12,15 @@ The -r options accepts a number of characters after it, with a used above meanin
 
 Here is the full list of available characters that can be used:
 
-f - failed
-E - error
-s - skipped
-x - xfailed
-X - xpassed
-p - passed
-P - passed with output
-a - all except pP
-A - all
+* f - failed
+* E - error
+* s - skipped
+* x - xfailed
+* X - xpassed
+* p - passed
+* P - passed with output
+* a - all except pP
+* A - all
 
 # Splinter for feature tests
 
