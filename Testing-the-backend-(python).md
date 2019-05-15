@@ -5,8 +5,8 @@ We have used `pytest` for our unit tests. We also use `pytest` to run splinter t
 ## To add a new pytest test
 
 * The file should be in the `tests` folder
-* The filename for the test must be of the format test_***.py or ***_test.py.
-* The test needs to be within a test_*** method within the file so that pytest will output a pass or fail. 
+* The filename for the test must be of the format `test_***.py` or `***_test.py`.
+* The test needs to be within a `test_***` method within the file so that pytest will output a pass or fail. 
 
 ## Extra information
 
@@ -40,5 +40,5 @@ This allows splinter tests to be run from within pytest using the `pytest` or `p
 These are the same rules as for pytest tests: 
 
 * The file should be in the `tests` folder
-* The filename for the test must be of the format test_***.py or ***_test.py.
-* The test needs to be within a test_*** method within the file so that pytest will output a pass or fail. 
+* The filename for the test must be of the format `test_***.py` or `***_test.py`.
+* The test needs to be within a `test_***` method within the file so that pytest will output a pass or fail. 
