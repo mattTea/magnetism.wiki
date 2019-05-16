@@ -12,9 +12,9 @@ There are two build scripts to build the environment on your local machine. They
 
 1. `pipenv install` - will install all dependencies from the pipfile
 
-2. Run these commands to setup environment variables (this needs to be part of the setup, perhaps as a script)
-  - `export APP_SETTINGS="config.Development"`
-  - `export DATABASE_URL="postgresql://localhost/magnetism"`
+2. Run these commands to setup environment variables
+  - `export APP_SETTINGS="development` - this is set to production in our Heroku app
+  - `export DATABASE_URL="postgresql://localhost/magnetism"` - this is set to the live database in the Heroku app
 
 3. Create the database `psql -c 'create database magnetism;'`
 
