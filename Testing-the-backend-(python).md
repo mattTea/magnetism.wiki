@@ -13,10 +13,10 @@ We have used `pytest` for our unit tests. We also use `pytest` to run splinter t
 Pytest out of the box doesn't include built in matchers, but you can install libraries (similar to installing rspec in Ruby). We haven't done that yet with pytest, but we have run tests in the following way:
 
 - `assert x == y` - this is useful for directly comparing strings. Also `assert x != y`
-- `assert substring in string - this is useful if you want to check just part of the string
+- `assert substring in string` - this is useful if you want to check just part of the string
 
 You can also compare if two objects are the same: 
-`object_1 is object_2` - we haven't tried this yet but this could be used to compare database results. This should invoke the __repr__ of the db table to check whether both objects have the same representation. 
+`object_1 is object_2` - we haven't tried this yet but this could be used to compare database results. This should invoke the `__repr__` of the db table to check whether both objects have the same representation. 
 
 ## Extra information
 
@@ -40,8 +40,8 @@ pytest can be configured to output a summary at the end of the tests. We are usi
 
 To use `splinter` for feature tests, we have installed two pips:
 
-splinter
-pytest-splinter
+`splinter`
+`pytest-splinter`
 
 This allows splinter tests to be run from within pytest using the `pytest` or `pytest -r A` command.
 
