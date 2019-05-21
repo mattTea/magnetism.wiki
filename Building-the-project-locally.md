@@ -1,6 +1,6 @@
 There are two build scripts to build the environment on your local machine. They do the following: 
 
-### `build/buildVM.sh`
+### `. apiBuild/buildVM.sh`
 
 1. `brew install pipenv` - install pipenv to then manage the other installs
 
@@ -8,11 +8,11 @@ There are two build scripts to build the environment on your local machine. They
 
 3. `pipenv shell` - takes you into the virtual environment
 
-### `build/buildEnv.sh`
+### `. apiBuild/buildEnv.sh`
 
 1. `pipenv install` - will install all dependencies from the pipfile
 
-2. Run these commands to setup environment variables
+2. Setup environment variables:
   - `export APP_SETTINGS="development` - this is set to production in our Heroku app
   - `export DATABASE_URL="postgresql://localhost/magnetism"` - this is set to the live database in the Heroku app
 
