@@ -1,4 +1,12 @@
-There are two build scripts to build the environment on your local machine. They do the following: 
+The API should be built inside a VM on your local machine. In order to set this up, you need to run the following two commands: 
+
+1. `. apiBuild/buildVM.sh` - this builds the VM and takes you into it
+2. `. apiBuild/buildEnv.sh` - this sets up the VM
+
+It is important that you run these as `source` (`.` is a shorthand for `source` rather than executing the file manually otherwise the export commands won't work)
+
+
+This is what the files do:  
 
 ### `. apiBuild/buildVM.sh`
 
