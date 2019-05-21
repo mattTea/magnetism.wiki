@@ -31,3 +31,6 @@ As a successful self-directed learner
 So that I can understand how I have grown
 I want to see a record of all the resources that have helped me along the way
 ```
+
+This is the diagram that we created to demonstrate the possible slices (MVP and further):
+![Slices](https://github.com/mattTea/magnetism/blob/master/problem/slices.jpeg)
