@@ -21,3 +21,8 @@
   * Whiteboard huddles to talk through options and make solution/design decisions
 
 * All development will be test-driven, starting with a feature test and subsequent unit tests
+
+
+### MVP and slices
+
+![Slices](https://github.com/mattTea/magnetism/blob/master/problem/slices.jpeg)
