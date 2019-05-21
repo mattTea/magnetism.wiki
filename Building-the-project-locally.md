@@ -19,6 +19,6 @@ There are two build scripts to build the environment on your local machine. They
 3. Create the database `psql -c 'create database magnetism;'`
 
 4. Run the database migration scripts:
-  - python src/manage.py db init;
-  - python src/manage.py db migrate;
-  - python src/manage.py db upgrade;
+  - `python src/manage.py db init;`
+  - `python src/manage.py db migrate;`
+  - `python src/manage.py db upgrade;`
