@@ -1,4 +1,4 @@
-Because the feature tests require the API to be running and available, you should create a VM () and run the API (`python3 app.py) before you run the tests. 
+Because the feature tests require the API to be running and available, you should [create the environment](https://github.com/mattTea/magnetism/wiki/API:-Building-locally) and run the API (`python3 app.py`) before you run the tests. 
 
 Within a built VM, you can run the tests in the following way: 
 
