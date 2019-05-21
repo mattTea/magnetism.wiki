@@ -1,0 +1,1 @@
+![This was our team architecture as drawn in week 1](https://github.com/mattTea/magnetism/blob/master/problem/IMG_6141.JPG)
